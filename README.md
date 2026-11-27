@@ -10,7 +10,7 @@
 <a href="https://github.com/mdinehin/laravel-ai-gateway-api/actions/workflows/lint.yml"><img src="https://github.com/mdinehin/laravel-ai-gateway-api/workflows/Linter/badge.svg" alt="Linter" /></a>
 <a href="https://github.com/mdinehin/laravel-ai-gateway-api/actions/workflows/coding-standards.yml"><img src="https://github.com/mdinehin/laravel-ai-gateway-api/actions/workflows/coding-standards.yml/badge.svg" alt="Coding Standards"></a>
 
-A production-ready RESTful API service built with Laravel 13 and the official Laravel AI SDK. It exposes multi-provider Large Language Model (LLM) capabilities, including OpenAI, Anthropic Claude, and Google Gemini, behind clean, structured endpoints.
+A production-ready RESTful API service built with the official [Laravel AI SDK](https://laravel.com/framework/docs/ai-sdk). It exposes multi-provider Large Language Model (LLM) capabilities, including OpenAI, Anthropic Claude, and Google Gemini, behind clean, structured endpoints.
 
 The service leverages an expressive, driver-based architecture to deliver fluent prompts, structured outputs, and seamless background job processing for client applications.
 
@@ -60,28 +60,28 @@ Postman collection: [laravel_ai_gateway_api.postman_collection.json](https://git
 
 | Endpoint | Description |
 | --- | --- |
-| `/health-check` | Health check |
-| `/verify-ai-sdk` | Verify AI SDK setup |
-| `/login` | Authenticate user credentials and issue a token |
-| `/user` | Get authenticated user |
-| `/base-agent` | Prompt base AI agent |
-| `/conversations/start` | Start conversation with an AI agent |
-| `/conversations/continue` | Continue conversation with an AI agent |
-| `/analysis/sentiment` | AI agent with structured output |
-| `/anonymous/simple` | Simple anonymous AI agent |
-| `/anonymous/structured` | Structured anonymous AI agent |
-| `/configured/creative` | Creative configured AI agent |
-| `/configured/precise` | Precise configured AI agent |
-| `/tools/time-assistant` | Tool-equipped AI agent |
-| `/web/search` | AI agent for searching the web |
-| `/web/fetch` | AI agent for fetching web content |
-| `/files/process-document-file` | Process document from file |
-| `/files/process-document-storage` | Process document from local storage |
-| `/files/process-image-file` | Process image from file |
-| `/files/process-image-url` | Process image from URL |
-| `/images/generate` | Generate image |
-| `/audio/generate` | Generate audio (text-to-speech) |
-| `/audio/transcribe` | Generate text (transcription) |
+| `/api/health-check` | Health check |
+| `/api/verify-ai-sdk` | Verify AI SDK setup |
+| `/api/login` | Authenticate user credentials and issue a token |
+| `/api/user` | Get authenticated user |
+| `/api/base-agent` | Prompt base AI agent |
+| `/api/conversations/start` | Start conversation with an AI agent |
+| `/api/conversations/continue` | Continue conversation with an AI agent |
+| `/api/analysis/sentiment` | AI agent with structured output |
+| `/api/anonymous/simple` | Simple anonymous AI agent |
+| `/api/anonymous/structured` | Structured anonymous AI agent |
+| `/api/configured/creative` | Creative configured AI agent |
+| `/api/configured/precise` | Precise configured AI agent |
+| `/api/tools/time-assistant` | Tool-equipped AI agent |
+| `/api/web/search` | AI agent for searching the web |
+| `/api/web/fetch` | AI agent for fetching web content |
+| `/api/files/process-document-file` | Process document from file |
+| `/api/files/process-document-storage` | Process document from local storage |
+| `/api/files/process-image-file` | Process image from file |
+| `/api/files/process-image-url` | Process image from URL |
+| `/api/images/generate` | Generate image |
+| `/api/audio/generate` | Generate audio (text-to-speech) |
+| `/api/audio/transcribe` | Generate text (transcription) |
 
 For detailed request/response payloads, query parameters, and example bodies, please import the Postman collection.
 
